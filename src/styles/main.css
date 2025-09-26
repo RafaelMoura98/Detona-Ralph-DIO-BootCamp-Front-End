@@ -1,0 +1,47 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-image: url(../images/wall.png);
+}
+
+.menu {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  height: 8rem;
+  width: 100%;
+  background-color: #522500;
+  color: #ffffff;
+  border-bottom: 4px solid #daa520;
+}
+
+.panel {
+  margin-top: 8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.square {
+  height: 200px;
+  width: 200px;
+  background-color: #25e073;
+  border: 1px solid #000000;
+}
+
+.menu-lives {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.enemy {
+  background-image: url(../images/ralph.png);
+  background-size: cover;
+}
+
+.menu-time h2,
+.menu-score h2 {
+  margin-top: 1rem;
+}
